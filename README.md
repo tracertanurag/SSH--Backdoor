@@ -1,10 +1,9 @@
 # Learning from an SSH Honeypot: A Backdoor Attempt
 
-What does a bot do when it finds an open SSH port? This walkthrough follows one, step by step, using logs from a Cowrie honeypot (on the T-Pot platform) on 11 August 2026.
+What does a bot do when it finds an open SSH port? This walkthrough follows one, step by step, using logs from a Cowrie honeypot (on the T-Pot platform) .
 
 ## What you'll learn
 
-- How to read Cowrie SSH logs
 - How attackers try to keep access using SSH keys
 - How to turn what you see into defences
 
